@@ -1,0 +1,20 @@
+[
+  {
+    "id": "free",
+    "name": "Free",
+    "price": "Free",
+    "limits": { "accounts": 1, "groups": 2, "campaigns": 1, "frequency": "daily" }
+  },
+  {
+    "id": "pro",
+    "name": "Pro",
+    "price": "$9.99/mo",
+    "limits": { "accounts": 5, "groups": 20, "campaigns": 10, "frequency": "hourly" }
+  },
+  {
+    "id": "enterprise",
+    "name": "Enterprise",
+    "price": "$49.99/mo",
+    "limits": { "accounts": 20, "groups": 100, "campaigns": 50, "frequency": "real‑time" }
+  }
+]
